@@ -1,0 +1,12 @@
+compile:
+  cmd: sleep 2 && echo compiled
+assets:
+  cmd: sleep 1 && echo assets
+build:
+  deps: [compile, assets]
+  cmd: echo building
+test:
+  deps: [build]
+  cmd: echo testing
+testing:
+  cmd: echo fuck me hard

@@ -1,0 +1,3 @@
+1. build a graph
+2. topo sort (detcts cycles also)
+3. process the 0 dependecy tasks in goroytines and have a loop with ch.Done
